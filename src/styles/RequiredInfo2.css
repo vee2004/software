@@ -229,16 +229,6 @@
     max-width: 320px;
   }
 
-  .select-wrapper::after {
-    content: "\25BC";
-    position: absolute;
-    right: 12px;
-    top: 50%;
-    transform: translateY(-50%);
-    pointer-events: none;
-    color: #666;
-    font-size: 12px;
-  }
 
   /* Force placeholder color via wrapper when empty (cross-browser fallback) */
   .select-wrapper.placeholder .category-select {
@@ -346,6 +336,9 @@
   background: #f8f8f8;
   font-size: 15px;
   transition: border-color 0.2s;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
 }
 
 .select-wrapper select:focus,
